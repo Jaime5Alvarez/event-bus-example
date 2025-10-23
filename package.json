@@ -1,0 +1,16 @@
+{
+	"name": "event-bus-example",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"format": "bunx --bun biome format --write"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.7",
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}
